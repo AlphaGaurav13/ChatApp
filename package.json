@@ -1,0 +1,24 @@
+{
+  "name": "chatapp",
+  "version": "1.0.0",
+  "description": "Mern Chat Application",
+  "keywords": [
+    "she",
+    "damn"
+  ],
+  "homepage": "https://github.com/AlphaGaurav13/ChatApp#readme",
+  "bugs": {
+    "url": "https://github.com/AlphaGaurav13/ChatApp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlphaGaurav13/ChatApp.git"
+  },
+  "license": "ISC",
+  "author": "Gaurav Kumar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node app.js"
+  }
+}
